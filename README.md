@@ -7,17 +7,17 @@ a minimalist shell program made in rust
 ###### bash: 50000-100000+ lines.
 ###### rssh: 39 lines.
 ##### main lang:
-###### bash: C and bash scripting.
-###### rssh: Rust.
+####### bash: C and bash scripting.
+####### rssh: Rust.
 ##### stage:
-###### bash: stable.
-###### rssh: experimental.
+####### bash: stable.
+####### rssh: experimental.
 ##### customization:
-###### bash: large.
-###### rssh: none/small.
+####### bash: large.
+####### rssh: none/small.
 ##### auto completion(with tab)
-###### bash: yes.
-###### rssh: no.
+####### bash: yes.
+####### rssh: no.
 #### clone
 ```
 git clone https://github.com/rob6742/rssh.git && cd rssh/
