@@ -4,20 +4,20 @@ a minimalist shell program made in rust
 ### rssh(short for "Rust Simple Shell") is a experimental minimal blazing-fast shell program made in rust
 #### quick comparison with bash(Bourne Again SHell):
 ##### lines of source code:
-###### bash: 50000-100000+ lines.
-###### rssh: 39 lines.
+#### bash: 50000-100000+ lines.
+#### rssh: 39 lines.
 ##### main lang:
-####### bash: C and bash scripting.
-####### rssh: Rust.
+##### bash: C and bash scripting.
+##### rssh: Rust.
 ##### stage:
-####### bash: stable.
-####### rssh: experimental.
+##### bash: stable.
+##### rssh: experimental.
 ##### customization:
-####### bash: large.
-####### rssh: none/small.
+##### bash: large.
+##### rssh: none/small.
 ##### auto completion(with tab)
-####### bash: yes.
-####### rssh: no.
+##### bash: yes.
+##### rssh: no.
 #### clone
 ```
 git clone https://github.com/rob6742/rssh.git && cd rssh/
